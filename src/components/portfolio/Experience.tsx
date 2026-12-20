@@ -1,9 +1,16 @@
 const Experience = () => {
   const experiences = [
     {
+      company: "Incept Data Solutions",
+      position: "Data Quality and Intergration Analyst",
+      duration: "Oct 2026 – Present",
+      description: "Building AI-powered data management solutions and intelligent agents, working across data quality, integration workflows, validation, automation, and enterprise data pipelines using modern data technologies.",
+      link: "https://www.inceptds.com/",
+    },
+    {
       company: "Pawgeny",
       position: "Founding Full-Stack Developer",
-      duration: "Nov 2025 – Present",
+      duration: "Nov 2025 – Sep 2026",
       description: "Developing a production-grade Next.js application with end-to-end functionality, integrating Supabase backend services and deploying the product MVP.",
       link: "https://pawgeny.com/",
     },
